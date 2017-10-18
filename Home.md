@@ -6,8 +6,8 @@
 
 **O Projekcie **
  Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowanymi w danej chwili na serwerze gry 
-![](https://zapodaj.net/f388ec24a04cc.png.html)
-![](https://zapodaj.net/76caaf68bc345.png.html)
+![](https://zapodaj.net/images/f388ec24a04cc.png)
+![](https://zapodaj.net/images/76caaf68bc345.png)
 
 **Koncepcja**
  
