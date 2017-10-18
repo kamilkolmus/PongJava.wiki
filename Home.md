@@ -43,4 +43,4 @@
 **Odpowiedzialność poszczególne etapy pracy**
 
 * Kamil Kolmus - aplikacja serwerowa + background aplikacji klienta(gry Pong)
-* Tomasz Kuźniar - foreground aplikacji klianta(gry Pong)
+* Tomasz Kuźniar - foreground aplikacji klienta(gry Pong)
