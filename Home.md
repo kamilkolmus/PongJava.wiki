@@ -40,7 +40,7 @@
   - funkcjonalność związana trybem dwu osobowym 
   - ładna oprawa graficzna.
 
-**Odpowiedzialność poszczególne etapy pracy**
+**Odpowiedzialność za poszczególne etapy pracy**
 
 * Kamil Kolmus - aplikacja serwerowa + background aplikacji klienta(gry Pong)
 * Tomasz Kuźniar - foreground aplikacji klienta(gry Pong)
