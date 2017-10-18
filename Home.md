@@ -9,10 +9,15 @@
 
 -tryb jednoosobowy (treningowy)
 
-![](https://zapodaj.net/images/f388ec24a04cc.png)
+![](https://zapodaj.net/images/76caaf68bc345.png)
+
+
 -tryb dwuosobowy
 
-![](https://zapodaj.net/images/76caaf68bc345.png)
+![](https://zapodaj.net/images/f388ec24a04cc.png)
+
+
+
 
 **Koncepcja**
  
