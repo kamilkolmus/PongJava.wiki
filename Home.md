@@ -5,27 +5,32 @@
 
 
 **O Projekcie **
- Gra Pong która umożliwi graczom rywalizacje on-line
+ Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowanymi w danej chwili na serwerze gry 
+![](https://zapodaj.net/f388ec24a04cc.png.html)
+![](https://zapodaj.net/76caaf68bc345.png.html)
 
 **Koncepcja**
  
- Gra Pong umożliwi graczom rywalizacje on linową. Gracze po przez aplikacje logować się będą na serwerze i będą mogli           wybrać rywala z pośród innych graczy zalogowanych w danej chwili na serwerze. Serwer postawiony zostanie na platformie Raspberry Pi.
+ Gra Pong umożliwi graczom rywalizacje on linową. Gracze po przez grę logować się będą na aplikacji serwerowej dzięki której będą mogli wybrać rywala z pośród innych graczy zalogowanych w danej chwili na serwerze. Serwer postawiony zostanie na platformie Raspberry Pi.lub komputerze stacjonarnym.
 ![](https://zapodaj.net/images/eccda85a229b9.png)
 
 **Harmonogram prac**
 
 * Na drugie seminarium
 
-  - funkcjonalność związana z logowaniem na serwerze
-  - lista graczy aktualnie zalogowanych
+  - Funkcjonalność związana z trybem treningowym (dla jednego gracza)
 
 * Na trzecie seminarium
 
-  - Na daną chwile nie jest jeszcze ustalono.
+  - funkcjonalność związana z logowaniem na serwerze
+  - pobieranie listy graczy aktualnie zalogowanych oraz zestawianie miedzy nimi połączenia
+
 * Na czwarte seminarium
 
-  - Na daną chwile nie jest jeszcze ustalono.
+  - funkcjonalność związana trybem dwu osobowym 
+  - ładna oprawa graficzna.
 
 **Odpowiedzialność poszczególne etapy pracy**
 
-Na daną chwile nie jest jeszcze ustalona. 
+* Kamil Kolmus - aplikacja serwerowa + background aplikacji klienta(gry Pong)
+* Tomasz Kuźniar - foreground aplikacji klianta(gry Pong)
