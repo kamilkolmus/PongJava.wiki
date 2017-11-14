@@ -1,6 +1,6 @@
 **Skład Zespołu**
 * Kamil Kolmus
-* Tomasz Kuźniar
+* Tomasz Kuźnar
 
 
 
