@@ -17,13 +17,6 @@
 ![](https://zapodaj.net/images/f388ec24a04cc.png)
 
 
-
-
-**Koncepcja**
- 
- Gra Pong umożliwi graczom rywalizacje on linową. Gracze po przez grę logować się będą na aplikacji serwerowej dzięki której będą mogli wybrać rywala z pośród innych graczy zalogowanych w danej chwili na serwerze. Serwer postawiony zostanie na platformie Raspberry Pi lub komputerze stacjonarnym.
-![](https://zapodaj.net/images/eccda85a229b9.png)
-
 **Harmonogram prac**
 
 * Na drugie seminarium
