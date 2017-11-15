@@ -16,4 +16,4 @@ Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowa
 **Odpowiedzialność za poszczególne etapy pracy**
 
 * Kamil Kolmus - aplikacja serwerowa + background aplikacji klienta(gry Pong)
-* Tomasz Kuźniar - foreground aplikacji klienta(gry Pong)
+* Tomasz Kuźnar - foreground aplikacji klienta(gry Pong)
