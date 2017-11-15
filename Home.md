@@ -1,1 +1,1 @@
-Welcome to the PongJava wiki!
+Witaj na wiki projektu gry Pong.
