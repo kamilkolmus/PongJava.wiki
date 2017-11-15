@@ -2,10 +2,7 @@
 * Kamil Kolmus
 * Tomasz Kuźnar
 
-
-
-**O Projekcie**
- Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowanymi w danej chwili na serwerze gry 
+Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowanymi w danej chwili na serwerze gry 
 
 -tryb jednoosobowy (treningowy)
 
