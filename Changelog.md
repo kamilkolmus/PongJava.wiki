@@ -5,3 +5,8 @@
   Rozgrywka Singleplayer gracz vs bot 
 
   Rozgrywka Multiplayer gracz vs gracz lokalnie
+* 0.2v - Druga wersja gry Pong 
+ 
+  Dodana Aplikacji Serwera. Logowanie na serwerze
+
+
