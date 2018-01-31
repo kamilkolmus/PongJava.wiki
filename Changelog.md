@@ -10,6 +10,6 @@
   Dodana Aplikacji Serwera. Logowanie na serwerze
 * 0.3v - Trzecia wersja gry Pong 
  
-  Realizacja rozgrywki sieciowej miedzy graczami. 
+  Realizacja rozgrywki sieciowej miedzy graczami. Oprawa graficzna dla aplikacji kienta
 
 
