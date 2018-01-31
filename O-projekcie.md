@@ -5,9 +5,10 @@
 Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowanymi w danej chwili na serwerze gry 
 
 -tryb jednoosobowy (gracz vs bot)
+
 -tryb dwuosobowy (lokalnie oraz rozgrywka sieciowa)
 
-Aplikacja Klienta
+Wygląd Aplikacji Klienta:
 ![](https://lh5.googleusercontent.com/8PsEmWu3EwN8hxhwpp4vfd_Uvta38WxtjLPWlofYAFJpjuhkC8_m2goWkKqCF8ajyh3_qfIaSd23oOtyouLd=w1920-h942)
 
 ![](https://lh3.googleusercontent.com/J0uxsD4f2Tvhcwg-IB54Wykn-PbJNqhv4XcY5S75A1YxapMWPVGH_U53x8VGDYKaEBVWhSCmbJSP-uu26zeW=w1920-h942)
