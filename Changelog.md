@@ -8,5 +8,8 @@
 * 0.2v - Druga wersja gry Pong 
  
   Dodana Aplikacji Serwera. Logowanie na serwerze
+* 0.3v - Trzecia wersja gry Pong 
+ 
+  Realizacja rozgrywki sieciowej miedzy graczami. 
 
 
