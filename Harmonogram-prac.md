@@ -11,5 +11,4 @@ Harmonogram prac
 
 * Na czwarte seminarium
 
-   Funkcjonalność związana trybem dwu osobowym
-   Ładna oprawa graficzna.
+   Funkcjonalność związana trybem dwu osobowym. Ładna oprawa graficzna.
