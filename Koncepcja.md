@@ -2,4 +2,4 @@
 
 Gra Pong umożliwi graczom rywalizacje on linową. Gracze po przez grę logować się będą na aplikacji serwerowej dzięki której będą mogli wybrać rywala z pośród innych graczy zalogowanych w danej chwili na serwerze. Serwer postawiony zostanie na platformie Raspberry Pi lub komputerze stacjonarnym. 
 
-![](https://camo.githubusercontent.com/bf3e233ce761724a5f60a74c66feb057ec900938/68747470733a2f2f7a61706f64616a2e6e65742f696d616765732f656363646138356132323962392e706e67)
+![](https://lh6.googleusercontent.com/ApiE6Rof_D45N2bUF4U7QwJWwDv5q3_1bFTu-0J2G0D5Ehw5iFerjKvcnwzc_fOow4Aw_dkhykqRkcsJx2C6=w1920-h942)
