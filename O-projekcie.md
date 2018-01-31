@@ -14,6 +14,12 @@ Gra Pong która umożliwi graczom rywalizacje on-line z innymi graczami zalogowa
 
 ![](https://lh3.googleusercontent.com/J0uxsD4f2Tvhcwg-IB54Wykn-PbJNqhv4XcY5S75A1YxapMWPVGH_U53x8VGDYKaEBVWhSCmbJSP-uu26zeW=w1920-h942)
 
+![](https://lh3.googleusercontent.com/5zSPYIAGPjN_LLBddpjHNin-hoSK7J-SWW74mw-n5Fhqmiws9GE5c4iJtROovXPS2aiRoplUybSQr-twynux=w1920-h942)
+
+![](https://lh4.googleusercontent.com/8kc-denFRDMRK4O74vCuUzw0HXHen8uPo3s0Ya5AlwJUEvzY5VPlG1E1zQs39ScZerlq3zR3B6KpbigwyHRp=w1920-h942)
+
+![](https://lh6.googleusercontent.com/Nt4IOtAYwz_HT4u39tHAgZOwaUXh10fAYMAmHLbMbLFiL18LuPe4nufx6NfVWMsdMCvVK3PkuJ8fdULNeq_7=w1920-h942)
+
 
 
 
